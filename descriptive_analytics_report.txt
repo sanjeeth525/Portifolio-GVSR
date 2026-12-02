@@ -1,0 +1,29 @@
+DESCRIPTIVE ANALYTICS REPORT
+==================================================
+Total Bookings: 12000
+Total Cancellations: 4938
+Cancellation Rate: 41.15%
+Total Estimated Revenue Loss: 5,397,389.10
+Average ADR: 277.09
+High-Risk Booking Count: 2276
+
+Top 5 Zones by Cancellation Rate:
+- Queens Airport Corridor: 52.74%
+- SoHo: 48.9%
+- Brooklyn Waterfront: 48.35%
+- Upper West Side: 39.96%
+- Chelsea: 38.94%
+
+Top 5 Zones by Revenue Loss:
+- Queens Airport Corridor: 750,020.18
+- Brooklyn Waterfront: 745,635.24
+- SoHo: 685,818.32
+- Midtown: 593,677.51
+- Chelsea: 510,532.38
+
+Key Findings:
+- No Deposit bookings have the highest cancellation rates.
+- Flexible refund policies are associated with more cancellations.
+- OTA channels tend to have higher cancellation rates.
+- Long lead time bookings are more likely to be canceled.
+- Some zones show much higher cancellation rates and revenue loss than others.

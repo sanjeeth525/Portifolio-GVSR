@@ -1,0 +1,5 @@
+lead_time_bucket,total_bookings,total_cancellations,cancellation_rate,total_revenue_loss,avg_adr
+Last Minute,258,69,26.74,76974.17,278.3
+Long Lead,9060,4058,44.79,4427243.56,276.76
+Medium Lead,1922,605,31.48,661763.91,278.57
+Short Lead,760,206,27.11,231407.46,276.89

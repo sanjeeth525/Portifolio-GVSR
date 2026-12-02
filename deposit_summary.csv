@@ -1,0 +1,4 @@
+deposit_type,total_bookings,total_cancellations,cancellation_rate,total_revenue_loss,avg_adr
+Full Deposit,1827,396,21.67,418290.05,274.93
+No Deposit,6919,3404,49.2,3738579.46,277.81
+Partial Deposit,3254,1138,34.97,1240519.59,276.79

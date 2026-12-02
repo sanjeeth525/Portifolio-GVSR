@@ -1,0 +1,4 @@
+predicted_risk_band,total_bookings,total_cancellations,cancellation_rate,total_revenue_loss,avg_adr
+High,2276,1637,71.92,1758514.97,271.19
+Low,4191,815,19.45,914526.31,280.82
+Medium,5533,2486,44.93,2724347.82,276.7

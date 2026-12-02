@@ -1,0 +1,11 @@
+zone_name,total_bookings,total_cancellations,cancellation_rate,total_revenue_loss,avg_adr
+Brooklyn Waterfront,1396,675,48.35,745635.24,281.21
+Chelsea,1202,468,38.94,510532.38,273.46
+Downtown,1229,474,38.57,510450.68,272.24
+Financial District,967,349,36.09,397689.64,287.68
+Jersey City Business Hub,938,334,35.61,361074.65,284.5
+Midtown,1637,520,31.77,593677.51,286.15
+Queens Airport Corridor,1422,750,52.74,750020.18,245.41
+SoHo,1231,602,48.9,685818.32,286.51
+Upper East Side,1007,378,37.54,428672.41,291.08
+Upper West Side,971,388,39.96,413818.09,268.8

@@ -1,0 +1,5 @@
+distribution_channel,total_bookings,total_cancellations,cancellation_rate,total_revenue_loss,avg_adr
+Corporate Portal,1757,625,35.57,667013.81,276.15
+Direct,3404,1206,35.43,1303772.61,276.55
+OTA,5050,2457,48.65,2695568.15,276.67
+Travel Agent,1789,650,36.33,731034.53,280.27

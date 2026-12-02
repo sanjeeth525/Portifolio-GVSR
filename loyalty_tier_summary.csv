@@ -1,0 +1,5 @@
+loyalty_tier,total_bookings,total_cancellations,cancellation_rate,total_revenue_loss,avg_adr
+Gold,2263,815,36.01,901225.04,279.74
+No Loyalty,5728,2447,42.72,2659372.67,276.05
+Platinum,1134,375,33.07,380249.99,277.86
+Silver,2875,1301,45.25,1456541.4,276.79

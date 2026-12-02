@@ -1,0 +1,5 @@
+refund_policy,total_bookings,total_cancellations,cancellation_rate,total_revenue_loss,avg_adr
+Flexible,4206,2104,50.02,2295575.5,278.31
+Moderate,3599,1531,42.54,1663779.62,276.91
+Non-Refundable,1792,471,26.28,510035.3,275.38
+Strict,2403,832,34.62,927998.68,276.51

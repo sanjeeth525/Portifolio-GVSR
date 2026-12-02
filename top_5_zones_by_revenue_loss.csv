@@ -1,0 +1,6 @@
+zone_name,total_bookings,total_cancellations,cancellation_rate,total_revenue_loss,avg_adr
+Queens Airport Corridor,1422,750,52.74,750020.18,245.41
+Brooklyn Waterfront,1396,675,48.35,745635.24,281.21
+SoHo,1231,602,48.9,685818.32,286.51
+Midtown,1637,520,31.77,593677.51,286.15
+Chelsea,1202,468,38.94,510532.38,273.46
